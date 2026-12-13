@@ -1,2 +1,14 @@
-# roblox-game-development
-Roblox game development using Roblox Studio, Luau scripting, Blender, and AI-assisted tools. Separate creative projects include documentary-style video production for TikTok.
+# Roblox Game Development
+
+Projects and experiments created with Roblox Studio, Luau scripting, Blender, and AI-assisted development tools.
+
+## Projects
+
+Projects will be documented here as development progresses.
+
+## Tools
+
+- Roblox Studio
+- Luau
+- Blender
+- AI-assisted development tools
